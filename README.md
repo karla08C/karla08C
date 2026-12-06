@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Olá,%20sou%20Karla%20Castro!%20🚀&fontSize=30&fontColor=fff&animation=fadeIn&fontAlignY=38" alt="Header Karla Castro" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Olá,%20sou%20Karla%20Castro!%20&fontSize=30&fontColor=fff&animation=fadeIn&fontAlignY=38" alt="Header Karla Castro" />
 </div>
 
 <div align="center">
