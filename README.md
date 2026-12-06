@@ -44,30 +44,6 @@ Acredito genuinamente no poder da colaboração e na força das conexões humana
 
 </div>
 
----
-
-###  Projetos em Destaque
-
-#### 📈 [Performance — Gestão de Metas & Comissões](https://github.com/karla08C/performance)
-*Plataforma de Gestão Comercial, Simulador What-If & Business Intelligence.*
-* **Descrição:** Sistema desenvolvido para cálculo dinâmico de comissões, aceleradores escalonados, super bônus e simulação de cenários em tempo real. Conecta regras financeiras de controladoria com engenharia de software de alta precisão.
-* **Tecnologias:** `React 19`, `TypeScript`, `Vite`, `Vitest (Testes Automatizados)`, `GitHub Actions (CI/CD)`, `Licença MIT`.
-* 🌐 **Live Demo:** [karla08c.github.io/performance](https://karla08c.github.io/performance/)
-
-
-#### 🖤 [Vitrine Negra Fortaleza](https://github.com/karla08C/vitrine-feira-negra-fortaleza)
-*Catálogo Digital e Fomento Comercial para Afroempreendedores da Feira Negra de Fortaleza/CE.*
-* **Descrição:** Plataforma que conecta consumidores diretamente aos empreendedores culturais e comerciais da Feira Negra, integrando curadoria automatizada com IA generativa (Google Gemini) e painel administrativo de gestão.
-* **Tecnologias:** `React 19`, `TypeScript`, `Tailwind CSS v4`, `Google Gemini AI SDK`, `Motion`, `Licença MIT`.
-* 🌐 **Live Demo:** [vitrine-feira-negra-fortaleza.vercel.app](https://vitrine-feira-negra-fortaleza.vercel.app)
-
-#### 🎯 [TalentHub ATS Simulator](https://github.com/karla08C/talenthub-ats-simulator)
-*Simulador de Pipeline de Recrutamento & Otimização de Currículos (Applicant Tracking System).*
-* **Descrição:** Aplicação desenvolvida para simular o comportamento dos principais sistemas ATS modernos, permitindo que candidatos analisem currículos em PDF antes de se candidatarem, identificando compatibilidade e aderência aos requisitos da vaga.
-* **Tecnologias:** `TypeScript`, `React`, `Tailwind CSS`, `Arquitetura Assíncrona`.
-* 🌐 **Live Demo:** [talent-hub-otimizador-curriculos-at.vercel.app](https://talent-hub-otimizador-curriculos-at.vercel.app)
-
----
 
 ###  Conecte-se Comigo
 
