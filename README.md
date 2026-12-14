@@ -5,7 +5,7 @@
 <div align="center">
   <h3>Desenvolvedora de Software com Foco em Produto & Gestora de Comunidade Tech</h3>
   <p>Conectando lógica de negócios, controladoria e tecnologia para criar soluções escaláveis.</p>
-  
+
   <a href="https://www.linkedin.com/in/karlaj-castro/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -16,7 +16,7 @@
 
 ---
 
-###  Sobre Mim
+### 👩‍💻 Sobre Mim
 
 Seja muito bem-vindo(a) ao meu espaço!
 
@@ -37,20 +37,22 @@ Acredito genuinamente no poder da colaboração e na força das conexões humana
 | :--- | :--- |
 | **Linguagens** | `TypeScript`, `JavaScript`, `Python`, `Java` |
 | **Frontend** | `React 19`, `Next.js`, `Tailwind CSS v4`, `HTML5/CSS3`, `Vite` |
-| **Backend & Banco de Dados** | `Node.js`, `Express`, `FastAPI`, `PostgreSQL`, `Prisma`, `MySQL`, `Pandas` |
+| **Backend & Banco de Dados** | `Node.js`, `Express`, `FastAPI`, `PostgreSQL`, `Prisma`, `MySQL` |
+| **Dados & BI** | `Pandas`, `Power BI` |
 | **IA & Inovação** | `Google Gemini AI SDK`, `Integrações de LLMs & Engenharia de Prompts` |
 | **Testes & Qualidade** | `Vitest (Testes Unitários Automatizados)`, `Oxlint`, `Clean Architecture` |
-| **DevOps & Ferramentas** | `Git & GitHub`, `GitHub Actions (CI/CD)`, `Vercel`, `GitHub Pages`, `Figma`, `Power BI` |
+| **DevOps & Ferramentas** | `Git & GitHub`, `GitHub Actions (CI/CD)`, `Vercel`, `GitHub Pages`, `Figma` |
 
 </div>
 
+---
 
-###  Conecte-se Comigo
+### 📬 Conecte-se Comigo
 
 Sinta-se à vontade para iniciar uma conexão para parcerias em projetos, comunidades ou oportunidades profissionais:
 
-*  **LinkedIn:** [linkedin.com/in/karlaj-castro](https://www.linkedin.com/in/karlaj-castro/)
-*  **E-mail:** [karlajennifer.castro@gmail.com](mailto:karlajennifer.castro@gmail.com)
+* **LinkedIn:** [linkedin.com/in/karlaj-castro](https://www.linkedin.com/in/karlaj-castro/)
+* **E-mail:** [karlajennifer.castro@gmail.com](mailto:karlajennifer.castro@gmail.com)
 
 ---
 
