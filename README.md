@@ -1,16 +1,18 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Olá,%20sou%20Karla%20Castro!%20&fontSize=30&fontColor=fff&animation=fadeIn&fontAlignY=38" alt="Header Karla Castro" />
+  <img src="./assets/header.svg" alt="Karla Castro — Software Developer (Product-minded), Mentora de Carreira Tech & Gestora de Comunidade" width="100%" />
 </div>
 
-<div align="center">
-  <h3>Desenvolvedora de Software com Foco em Produto & Gestora de Comunidade Tech</h3>
-  <p>Conectando lógica de negócios, controladoria e tecnologia para criar soluções escaláveis.</p>
+<br />
 
+<div align="center">
   <a href="https://www.linkedin.com/in/karlaj-castro/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=06B6D4" alt="LinkedIn" />
+  </a>
+  <a href="https://kinatech.com.br/" target="_blank">
+    <img src="https://img.shields.io/badge/Kina_Tech-0F172A?style=for-the-badge&logo=googlechrome&logoColor=8B5CF6" alt="Kina Tech" />
   </a>
   <a href="mailto:karlajennifer.castro@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/E--mail-0F172A?style=for-the-badge&logo=gmail&logoColor=10B981" alt="E-mail" />
   </a>
 </div>
 
@@ -20,12 +22,27 @@
 
 Seja muito bem-vindo(a) ao meu espaço!
 
-Estou vivendo uma transição de carreira consolidada para a tecnologia, unindo minha sólida bagagem em **Controladoria, Finanças e Gestão de Processos** ao universo do Desenvolvimento de Software. Atualmente, sou graduanda em **Tecnologia da Informação** e atuo como **Desenvolvedora de Software focada em produto**.
+Sou **Desenvolvedora de Software focada em produto**, **Mentora de Carreira Tech** e graduanda em **Tecnologia da Informação**, unindo minha sólida bagagem em **Controladoria, Finanças e Gestão de Processos** ao desenvolvimento de aplicações web modernas com **TypeScript, React, Node.js, Python e IA**.
 
-Acredito genuinamente no poder da colaboração e na força das conexões humanas. No ecossistema de inovação de Fortaleza/CE, dedico minha energia e liderança como **Gestora de Comunidade** na **GitTogether** e **Coda.ce**, impulsionando iniciativas de engajamento e ajudando a fortalecer a nossa comunidade dev local.
+No ecossistema de inovação de **Fortaleza/CE**, atuo como **Gestora de Comunidade** na **GitTogether** e **Coda.ce**, impulsionando iniciativas de aprendizado prático, transição de carreira e boas práticas de engenharia.
 
-* 💡 **No que acredito:** Código limpo é fundamental, mas construir soluções que resolvam problemas reais de negócio e aproximem a comunidade é o que realmente me move.
-* 🤝 **Vamos conversar?** Se você quiser trocar ideias sobre desenvolvimento de produto, gestão de processos ou comunidades tech, meu perfil está sempre aberto para novas conexões!
+* 💡 **Visão de Produto & Engenharia:** Código limpo, testes automatizados, CI/CD e documentação clara são a base para entregar soluções que resolvem problemas reais de negócio.
+* 🧭 **Mentoria de Carreira:** Apoio profissionais em transição e início de carreira em TI com direcionamento de portfólio, open-source e rotina de engenharia.
+
+---
+
+### 🚀 Vitrine de Projetos em Destaque
+
+Projetos autorais construídos com foco em **problema real de negócio, arquitetura limpa, documentação completa e deploy contínuo**:
+
+| Projeto | Problema Resolvido | Stack & Boas Práticas | Acesso |
+| :--- | :--- | :--- | :---: |
+| **[Radar Tech Brasil](https://github.com/karla08C/radar-tech-brasil)** | Monitoramento automatizado de editais de fomento, aceleração e hackathons no Brasil | `TypeScript` `React` `Express` `CI/CD` `Testes` `MIT` | [🌐 Demo](https://radartech-sooty.vercel.app/) |
+| **[Performance (SPM)](https://github.com/karla08C/performance)** | Gestão de metas, cálculo dinâmico de comissões, aceleradores e simulador *what-if* | `TypeScript` `React` `Tailwind` `CI/CD` `Testes` `MIT` | [🌐 Demo](https://karla08c.github.io/performance/) |
+| **[DISC Tech 2.0](https://github.com/karla08C/disc-tech)** | Análise de perfil comportamental DISC e plano de transição 30-60-90 dias para TI | `React 19` `D3.js` `Gemini AI` `CI/CD` `Testes` `MIT` | [🌐 Demo](https://disc-tech.vercel.app/) |
+| **[DevMatch](https://github.com/karla08C/DevMatch)** | Curadoria, busca ao vivo e mentoria IA para escolher projetos open-source no GitHub | `React 19` `Express` `GitHub API` `CI/CD` `Testes` `Apache-2.0` | [📂 Código](https://github.com/karla08C/DevMatch) |
+| **[Matéria em Dia](https://github.com/karla08C/Minha-materia)** | Transforma PDFs e apostilas de EAD em aulas em áudio, flashcards, quiz e tutor IA | `React 19` `Gemini TTS` `Vercel Serverless` `CI/CD` `MIT` | [🌐 Demo](https://minha-materia.vercel.app/) |
+| **[Hub Tech Gratuito](https://github.com/karla08C/hub-tech-gratuito)** | Guia open-source de curadoria de cursos gratuitos em carreira, tech, IA, dados e agilidade | `Open Source` `Curadoria` `Comunidade` `MIT` | [📂 Guia](https://github.com/karla08C/hub-tech-gratuito) |
 
 ---
 
@@ -47,17 +64,31 @@ Acredito genuinamente no poder da colaboração e na força das conexões humana
 
 ---
 
-### 📬 Conecte-se Comigo
+### 📊 Estatísticas & Consistência no GitHub
 
-Sinta-se à vontade para iniciar uma conexão para parcerias em projetos, comunidades ou oportunidades profissionais:
+<div align="center">
+  <img height="168" src="https://github-readme-stats.vercel.app/api?username=karla08C&show_icons=true&bg_color=0F172A&border_color=334155&title_color=8B5CF6&icon_color=06B6D4&text_color=F8FAFC&locale=pt-br" alt="Estatísticas do GitHub de Karla Castro" />
+  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karla08C&layout=compact&bg_color=0F172A&border_color=334155&title_color=8B5CF6&text_color=F8FAFC&locale=pt-br" alt="Linguagens mais usadas por Karla Castro" />
+</div>
 
-* **LinkedIn:** [linkedin.com/in/karlaj-castro](https://www.linkedin.com/in/karlaj-castro/)
-* **E-mail:** [karlajennifer.castro@gmail.com](mailto:karlajennifer.castro@gmail.com)
+<br />
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=karla08C&background=0F172A&border=334155&ring=8B5CF6&fire=06B6D4&currStreakLabel=06B6D4&sideLabels=F8FAFC&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&locale=pt_BR" alt="GitHub Streak de Karla Castro" />
+</div>
 
 ---
 
-<p align="center"><i>"Construindo lógica, transformando processos e conectando pessoas."</i></p>
+### 📬 Conecte-se Comigo
+
+Aberta a conexões sobre **desenvolvimento de produto, mentoria de carreira, comunidades tech e projetos open-source**:
+
+* **LinkedIn:** [linkedin.com/in/karlaj-castro](https://www.linkedin.com/in/karlaj-castro/)
+* **Site / Portfólio:** [kinatech.com.br](https://kinatech.com.br/)
+* **E-mail:** [karlajennifer.castro@gmail.com](mailto:karlajennifer.castro@gmail.com)
+
+<br />
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=80&section=footer" alt="Footer Karla Castro" />
+  <img src="./assets/footer.svg" alt="Construindo lógica, transformando processos e conectando pessoas." width="100%" />
 </div>
