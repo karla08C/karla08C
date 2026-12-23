@@ -1,89 +1,55 @@
-<svg width="1200" height="270" viewBox="0 0 1200 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="236" viewBox="0 0 1200 236" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="270" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0F172A"/>
-      <stop offset="55%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#0F172A"/>
+    <linearGradient id="corpBg" x1="0" y1="0" x2="1200" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
-    <linearGradient id="accentGrad" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#8B5CF6"/>
-      <stop offset="100%" stop-color="#06B6D4"/>
+    <linearGradient id="corpAccent" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
     </linearGradient>
-    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="270" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#334155" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.55"/>
+    <linearGradient id="topBarGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="60%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#1E293B"/>
     </linearGradient>
-    <radialGradient id="purpleGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 60) rotate(30) scale(340 200)">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.26"/>
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1040 220) rotate(-20) scale(360 190)">
-      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.7"/>
-    </pattern>
-    <clipPath id="clipCard">
-      <rect x="1" y="1" width="1198" height="268" rx="18"/>
+    <clipPath id="corpClip">
+      <rect x="1" y="1" width="1198" height="234" rx="12"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#clipCard)">
-    <!-- Canvas -->
-    <rect width="1200" height="270" fill="url(#bgGrad)"/>
-    <rect width="1200" height="270" fill="url(#grid)"/>
-    <rect width="1200" height="270" fill="url(#purpleGlow)"/>
-    <rect width="1200" height="270" fill="url(#cyanGlow)"/>
+  <g clip-path="url(#corpClip)">
+    <!-- Background -->
+    <rect width="1200" height="236" fill="url(#corpBg)"/>
+    <!-- Subtle architectural accent lines -->
+    <line x1="740" y1="0" x2="740" y2="236" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="0" width="1200" height="4" fill="url(#topBarGrad)"/>
 
-    <!-- Top Terminal Bar -->
-    <rect x="0" y="0" width="1200" height="36" fill="#0B1120" fill-opacity="0.85"/>
-    <line x1="0" y1="36" x2="1200" y2="36" stroke="#1E293B" stroke-width="1"/>
-    <circle cx="26" cy="18" r="5.5" fill="#EF4444"/>
-    <circle cx="44" cy="18" r="5.5" fill="#F59E0B"/>
-    <circle cx="62" cy="18" r="5.5" fill="#10B981"/>
-    <text x="86" y="22" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12">~/karla08C/portfolio.tsx</text>
-    <text x="1174" y="22" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11">TypeScript • Product • AI</text>
+    <!-- Left Executive Identity -->
+    <text x="52" y="54" fill="#38BDF8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.2">ENGENHARIA DE SOFTWARE  •  PRODUTO &amp; NEGÓCIOS</text>
 
-    <!-- Left Content -->
-    <!-- Pill Badge -->
-    <rect x="48" y="58" width="318" height="28" rx="14" fill="#1E293B" stroke="#8B5CF6" stroke-opacity="0.65" stroke-width="1"/>
-    <circle cx="66" cy="72" r="4" fill="#06B6D4"/>
-    <text x="78" y="76" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">SOFTWARE DEVELOPER • PRODUCT-MINDED</text>
+    <text x="52" y="108" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.6">Karla Castro</text>
+    <rect x="52" y="122" width="150" height="3" rx="1.5" fill="url(#corpAccent)"/>
 
-    <!-- Name -->
-    <text x="48" y="142" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8">Karla Castro</text>
-    <rect x="48" y="155" width="210" height="4" rx="2" fill="url(#accentGrad)"/>
+    <text x="52" y="158" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="16" font-weight="600">Desenvolvedora de Software  |  Mentora de Carreira Tech  |  Gestora de Comunidade</text>
+    <text x="52" y="188" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="14">Unindo controladoria, processos corporativos e tecnologia para entregar software escalável.</text>
 
-    <!-- Tagline -->
-    <text x="48" y="192" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="17" font-weight="600">Mentora de Carreira Tech  •  Gestora de Comunidade (GitTogether &amp; Coda.ce)</text>
-    <text x="48" y="222" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="14.5">Conectando lógica de negócios, controladoria e tecnologia para produtos escaláveis.</text>
+    <!-- Right Executive Summary Panel -->
+    <text x="776" y="56" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="1.8">PILARES DE ATUAÇÃO</text>
+    <line x1="776" y1="68" x2="1148" y2="68" stroke="#1E293B" stroke-width="1"/>
 
-    <!-- Right Code Card -->
-    <rect x="752" y="58" width="402" height="184" rx="14" fill="#1E293B" fill-opacity="0.88" stroke="#334155" stroke-width="1.2"/>
-    <rect x="752" y="58" width="402" height="28" rx="14" fill="#0F172A" fill-opacity="0.55"/>
-    <text x="772" y="76" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11">profile.config.ts</text>
-    <circle cx="1134" cy="72" r="4" fill="#10B981"/>
+    <rect x="776" y="86" width="6" height="6" rx="1" fill="#2563EB"/>
+    <text x="794" y="93" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="13.5">Desenvolvimento Web: TypeScript, React, Node &amp; Python</text>
 
-    <text x="772" y="108" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5">
-      <tspan fill="#8B5CF6">const</tspan><tspan fill="#F8FAFC"> karla = {</tspan>
-    </text>
-    <text x="788" y="130" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5">
-      <tspan fill="#06B6D4">focus:</tspan><tspan fill="#10B981"> "Produto, IA &amp; Negócios"</tspan><tspan fill="#94A3B8">,</tspan>
-    </text>
-    <text x="788" y="152" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5">
-      <tspan fill="#06B6D4">stack:</tspan><tspan fill="#F8FAFC"> [</tspan><tspan fill="#10B981">"TS"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#10B981">"React"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#10B981">"Node"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#10B981">"Python"</tspan><tspan fill="#F8FAFC">]</tspan><tspan fill="#94A3B8">,</tspan>
-    </text>
-    <text x="788" y="174" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5">
-      <tspan fill="#06B6D4">practices:</tspan><tspan fill="#10B981"> "Clean Arch, CI/CD &amp; Tests"</tspan><tspan fill="#94A3B8">,</tspan>
-    </text>
-    <text x="788" y="196" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5">
-      <tspan fill="#06B6D4">location:</tspan><tspan fill="#10B981"> "Fortaleza, CE — Brasil"</tspan>
-    </text>
-    <text x="772" y="218" fill="#F8FAFC" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5">};</text>
+    <rect x="776" y="116" width="6" height="6" rx="1" fill="#38BDF8"/>
+    <text x="794" y="123" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="13.5">Engenharia: Clean Architecture, Testes &amp; CI/CD</text>
+
+    <rect x="776" y="146" width="6" height="6" rx="1" fill="#2563EB"/>
+    <text x="794" y="153" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="13.5">Negócios: Controladoria, Produto &amp; Inteligência Artificial</text>
+
+    <rect x="776" y="176" width="6" height="6" rx="1" fill="#38BDF8"/>
+    <text x="794" y="183" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="13.5">Comunidade: GitTogether &amp; Coda.ce (Fortaleza, CE)</text>
   </g>
 
-  <!-- Outer Border -->
-  <rect x="1" y="1" width="1198" height="268" rx="18" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="234" rx="12" stroke="#1E293B" stroke-width="1.5"/>
 </svg>
